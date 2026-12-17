@@ -1,0 +1,198 @@
+/* Neti web sitesi: uygulamanın krem teması. */
+:root {
+  --zemin: #f7f5f0;
+  --kart: #ffffff;
+  --kenar: #d5cfc2;
+  --petrol: #1f2e2a;
+  --ikincil: #6b6760;
+  --sampanya: #c8a96e;
+  --sampanya-zemini: #f3ebdd;
+  --kitap: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+  --duz: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--zemin);
+  color: var(--petrol);
+  font-family: var(--duz);
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+a {
+  color: var(--petrol);
+}
+
+a:focus-visible,
+summary:focus-visible {
+  outline: 2px solid var(--sampanya);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.ust,
+main,
+.alt {
+  width: min(100% - 40px, 760px);
+  margin-inline: auto;
+}
+
+.ust {
+  padding: 28px 0 8px;
+}
+
+.marka {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 650;
+  font-size: 20px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+}
+
+main {
+  padding: 24px 0 56px;
+}
+
+h1,
+h2 {
+  font-family: var(--kitap);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: clamp(32px, 6vw, 48px);
+  line-height: 1.15;
+  margin: 8px 0 20px;
+}
+
+h2 {
+  font-size: 22px;
+  line-height: 1.3;
+  margin: 0 0 8px;
+}
+
+/* Tanıtım sayfası */
+.giris {
+  padding: 32px 0 40px;
+  border-bottom: 1px solid var(--kenar);
+}
+
+.ozet {
+  color: var(--ikincil);
+  font-size: 19px;
+  max-width: 36em;
+  margin: 0 0 28px;
+}
+
+.rozet {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: var(--petrol);
+  color: var(--zemin);
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.ozellikler {
+  display: grid;
+  gap: 16px;
+  margin-top: 40px;
+}
+
+@media (min-width: 720px) {
+  .ozellikler {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.ozellikler article {
+  background: var(--kart);
+  border: 1px solid var(--kenar);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow:
+    0 1px 2px rgba(31, 46, 42, 0.05),
+    0 6px 16px rgba(31, 46, 42, 0.07);
+  position: relative;
+}
+
+.ozellikler article::before {
+  content: '';
+  display: block;
+  width: 32px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--sampanya);
+  margin-bottom: 14px;
+}
+
+.ozellikler p {
+  margin: 0;
+  color: var(--ikincil);
+  font-size: 16px;
+}
+
+/* Gizlilik ve Koşullar */
+.belge section {
+  padding: 18px 0;
+  border-top: 1px solid var(--kenar);
+}
+
+.belge p {
+  margin: 0 0 10px;
+}
+
+/* Destek */
+.sss details {
+  background: var(--kart);
+  border: 1px solid var(--kenar);
+  border-radius: 14px;
+  padding: 16px 20px;
+  margin-bottom: 12px;
+}
+
+.sss summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.sss details p {
+  margin: 10px 0 0;
+  color: var(--ikincil);
+}
+
+.destek main > section:last-child {
+  margin-top: 32px;
+}
+
+.alt {
+  border-top: 1px solid var(--kenar);
+  padding: 24px 0 40px;
+  color: var(--ikincil);
+  font-size: 15px;
+}
+
+.alt nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin-bottom: 8px;
+}
