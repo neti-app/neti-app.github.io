@@ -61,8 +61,9 @@ main,
 }
 
 .logo {
-  width: 40px;
-  height: 40px;
+  display: block;
+  width: 84px;
+  height: auto;
 }
 
 main {
